@@ -15,5 +15,11 @@ elif IsInstalled terminator; then
 	cmd='terminator -e'
 elif IsInstalled xterm; then
 	cmd='xterm -e'
+elif IsInstalled velocitty; then
+	cmd='velocitty -e'
+elif IsInstalled ghostty; then
+	cmd='ghostty -e'
+elif IsInstalled kwi; then
+	cmd='kwi -e'
 fi
 echo $cmd
